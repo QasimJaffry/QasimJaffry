@@ -20,7 +20,7 @@ Client code is private, so those link to the live apps.
 
 - [breakwater](https://github.com/QasimJaffry/breakwater): tells you which old app versions an API change will break, using the fields real installs actually read
 - [verified-analyst](https://github.com/QasimJaffry/verified-analyst): an AI analyst that has to back every number with a SQL result, or it doesn't get to answer
-- [idk-check](https://github.com/QasimJaffry/idk-check): fails CI when a support bot makes things up, or refuses questions it could answer
+- [idk-check](https://github.com/QasimJaffry/idk-check): fails CI when a support bot makes things up, or refuses questions it could answer. Innerverse uses its judge to test Mira, the on-device assistant
 - [museum-of-your-stuff](https://github.com/QasimJaffry/museum-of-your-stuff): photograph your stuff and an AI curator writes its museum label
 
 ## Things I learned the hard way
